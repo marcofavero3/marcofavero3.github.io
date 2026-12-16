@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Marco Favero Jr. · Desenvolvedor full stack">
-<meta property="og:description" content="Java com Spring Boot, Angular e React. Passe o mouse pela cidade: cada prédio acende e mostra uma parte do meu currículo.">
+<meta property="og:description" content="Java com Spring Boot, Angular e React. Uma cidade em pixel art: cada prédio acende e mostra uma parte do meu currículo.">
 <meta property="og:url" content="https://marcofavero3.github.io/">
 <meta property="og:image" content="https://marcofavero3.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -69,6 +69,10 @@ h3{font:600 1.05rem var(--body);margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
 .grid div{background:var(--panel);padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .grid span{font:500 .72rem var(--mono);color:var(--dim)}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.others{max-width:none}
+.others b{font-weight:600;color:var(--ink)}
+.btn{display:inline-block;padding:11px 16px;border:1px solid var(--amber);font:500 .85rem var(--mono);text-decoration:none}
 .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);list-style:none;margin:0;padding:0}
 .contact li{background:var(--panel);padding:14px;min-width:0;overflow-wrap:anywhere}
 .contact b{display:block;font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
@@ -79,7 +83,7 @@ h3{font:600 1.05rem var(--body);margin:0}
 <div class="wrap">
 <header class="hero">
   <div class="intro">
-    <p class="eyebrow">Desenvolvedor full stack · Dracena, SP · remoto · inglês C1</p>
+    <p class="eyebrow">Desenvolvedor full stack · Dracena, SP · remoto · disponível para início imediato</p>
     <h1>MARCO FAVERO <span>JR.</span></h1>
     <p class="lead">Java com Spring Boot no back-end, Angular e React no front. Construo o sistema inteiro, do banco à tela.</p>
     <div class="card" id="card" aria-live="polite">
@@ -101,11 +105,11 @@ h3{font:600 1.05rem var(--body);margin:0}
   <ul class="xp">
     <li><span class="when"><b>Dev Dog Studio</b>abr/2026 até hoje</span><div><h3>Fundador e desenvolvedor</h3>
       <p class="dim">Meu estúdio de software. Sistemas sob medida, automações e landing pages para pequenos negócios, do levantamento ao deploy. <a href="https://devdogstudio.com.br" target="_blank" rel="noopener">devdogstudio.com.br</a></p></div></li>
-    <li><span class="when"><b>Code Centauri</b>out/2024 a nov/2025<br>1 ano e 2 meses · remoto</span><div><h3>Desenvolvedor full stack</h3>
-      <p class="dim">Java com Spring Boot no back-end, Angular e React no front-end. Atuei em todas as frentes de três plataformas que desenvolvemos e escalamos em equipe: back-end, front-end, integração com APIs e testes.</p>
+    <li><span class="when"><b>Code Centauri</b>out/2024 a nov/2025<br>13 meses, CLT · remoto</span><div><h3>Desenvolvedor full stack</h3>
+      <p class="dim">Java com Spring Boot no back-end, Angular e React no front-end. Atuei em todas as frentes de três plataformas que desenvolvemos e escalamos em equipe: back-end, front-end e integração com APIs.</p>
       <ul class="sub">
-        <li class="dim"><b><a href="https://www.amp.org.br/web/" target="_blank" rel="noopener">AMP</a>, Associação Médica do Paraná.</b> Criei o módulo financeiro, que a plataforma ainda não tinha, com pagamentos pela API do Pagar.me, e ajustei o módulo com testes em todas as plataformas.</li>
-        <li class="dim"><b><a href="https://viddaa.com.br/" target="_blank" rel="noopener">VIDDAA</a>, gestão médica.</b> Back-end e front-end, com prescrição médica digital integrada à Memed.</li>
+        <li class="dim"><b><a href="https://www.amp.org.br/web/" target="_blank" rel="noopener">AMP</a>, Associação Médica do Paraná.</b> Construí com o time o módulo financeiro que a plataforma não tinha: boleto, PIX, cartão, cobrança recorrente, webhooks, conciliação e controle de inadimplência, com a API do Pagar.me.</li>
+        <li class="dim"><b><a href="https://viddaa.com.br/" target="_blank" rel="noopener">VIDDAA</a>, gestão médica.</b> Back-end e front-end, com prescrição digital integrada à Memed e pagamentos pela Iugu.</li>
         <li class="dim"><b><a href="https://tot.digital/" target="_blank" rel="noopener">TOT.DIGITAL</a>, contabilidade digital.</b> Back-end e front-end, com pagamentos pelo Pagar.me.</li>
       </ul>
       <p class="sublabel">Automações em n8n para outros clientes</p>
@@ -114,7 +118,8 @@ h3{font:600 1.05rem var(--body);margin:0}
         <li class="dim"><b>AGP.</b> Consulta automática de registro de marca pela InfoSimples.</li>
         <li class="dim"><b>MC3.</b> Custos de obra reunidos num painel de BI, no lugar de dezenas de planilhas.</li>
       </ul></div></li>
-    <li><span class="when"><b>Startalk.Pro</b>mar/2024 a out/2024<br>8 meses · remoto</span><div><h3>Desenvolvedor full stack</h3><p class="dim">Foco em automações com n8n e em suporte e atendimento ao cliente.</p></div></li>
+    <li><span class="when"><b>Startalk.Pro</b>mar/2024 a out/2024<br>8 meses · remoto</span><div><h3>Programador e suporte</h3><p class="dim">Automações e integrações com n8n, webhooks, Supabase e JavaScript, incluindo mensagens de WhatsApp pelo Helena CRM. Suporte técnico aos clientes da plataforma, do diagnóstico à solução.</p></div></li>
+    <li><span class="when"><b>Autônomo</b>nov/2023 até hoje</span><div><h3>Desenvolvedor full stack</h3><p class="dim">Em paralelo aos empregos: ajustes nos módulos financeiro e de BI de uma plataforma de analytics na vmageste (NestJS, Next.js, ClickHouse), além de sites, landing pages, automações e um e-commerce em Nuvemshop para pequenos negócios.</p></div></li>
     <li><span class="when"><b>Infox Computers</b>desde 2019</span><div><h3>Antes do código: suporte e infraestrutura</h3><p class="dim">Atendimento ao cliente, infraestrutura, manutenção de hardware e venda de peças na minha assistência técnica.</p></div></li>
   </ul>
 </section>
@@ -122,21 +127,23 @@ h3{font:600 1.05rem var(--body);margin:0}
 <section id="proj">
   <h2 class="sec">PROJETOS</h2>
   <div class="grid">
-    <div><span>NO AR · REACT · TYPESCRIPT · SUPABASE</span><h3>Bancada</h3><p class="dim">Sistema de operações de uma assistência técnica: ordens de serviço, kanban, agenda, contas a receber e estoque por lotes com FIFO.</p></div>
+    <div><span>EM TESTES · JAVA 21 · SPRING BOOT · ANGULAR · POSTGRESQL</span><h3>Margem</h3><p class="dim">ERP web multiempresa para lojas: vendas, estoque com custo médio, ordens de serviço, crediário e financeiro, com o lucro real de cada venda. Cada loja só vê os próprios dados. <a href="https://erp-loja-site.vercel.app" target="_blank" rel="noopener">erp-loja-site.vercel.app</a></p></div>
+    <div><span>CÓDIGO ABERTO · JAVA 21 · SPRING BOOT 3 · SPRING SECURITY · ANGULAR 21</span><h3>Kanban</h3><p class="dim">API REST multi-tenant com login JWT, quadros, colunas e tarefas, com PostgreSQL e Docker, e front em Angular. No GitHub: <a href="https://github.com/marcofavero3/kanban-api" target="_blank" rel="noopener">kanban-api</a> e <a href="https://github.com/marcofavero3/kanban-ui" target="_blank" rel="noopener">kanban-ui</a></p></div>
+    <div><span>EM USO POR 2 PESSOAS · REACT · TYPESCRIPT · SUPABASE</span><h3>Bancada</h3><p class="dim">Sistema de operações de uma assistência técnica: ordens de serviço, kanban, agenda, contas a receber e estoque por lotes com FIFO.</p></div>
     <div><span>NO AR · REACT · SUPABASE · RESEND</span><h3>Closr</h3><p class="dim">Micro-SaaS de propostas e contratos para freelancers. <a href="https://useclosr.vercel.app" target="_blank" rel="noopener">useclosr.vercel.app</a></p></div>
     <div><span>EM TESTES · ANGULAR · SUPABASE · LLM</span><h3>StudyOS</h3><p class="dim">Plataforma de estudos com IA. Dados de cada usuário isolados no banco com RLS e aulas processadas em lote por um modelo de linguagem.</p></div>
     <div><span>EM USO POR UM CLIENTE · REACT · SUPABASE</span><h3>FavSys</h3><p class="dim">Gestão para vendedores do Mercado Livre: estoque, taxa calculada por venda e painel de indicadores. Roda localmente para um vendedor.</p></div>
-    <div><span>EM CONSTRUÇÃO · N8N · REACT · SUPABASE · LLM</span><h3>MatchCV</h3><p class="dim">Recebe o texto ou o link da vaga e um fluxo no n8n gera o currículo adaptado a ela, com as palavras-chave que a vaga pede. Tem prévia, download em PDF e um painel para acompanhar as candidaturas por status.</p></div>
-    <div><span>PAUSADO · REACT · SUPABASE · N8N · LLM</span><h3>PostDog</h3><p class="dim">Gerador de conteúdo para redes sociais de pequenos negócios. Fora do ar no momento.</p></div>
   </div>
+  <p class="dim others"><b>Outros projetos:</b> MatchCV (currículo adaptado à vaga, em construção) · PostDog (conteúdo para redes sociais, pausado)</p>
 </section>
 
 <section id="stack">
   <h2 class="sec">STACK</h2>
-  <div class="grid">
-    <div><span>BACK-END</span><h3>Java com Spring Boot</h3><p class="dim">APIs, regras de negócio e modelagem de dados.</p></div>
-    <div><span>FRONT-END</span><h3>Angular e React</h3><p class="dim">TypeScript nos dois. Interfaces de uso diário, responsivas.</p></div>
+  <div class="grid two">
+    <div><span>BACK-END</span><h3>Java com Spring Boot</h3><p class="dim">Java 11, 17 e 21, Spring Boot 3, Spring Security, JWT, JPA/Hibernate, Flyway e Maven.</p></div>
+    <div><span>FRONT-END</span><h3>Angular e React</h3><p class="dim">Angular, TypeScript, RxJS, React e Tailwind.</p></div>
     <div><span>DADOS</span><h3>PostgreSQL</h3><p class="dim">Modelagem relacional e isolamento por usuário com RLS.</p></div>
+    <div><span>FERRAMENTAS</span><h3>Docker e Linux</h3><p class="dim">Docker, GitHub Actions, GitLab, Jira e Linux.</p></div>
   </div>
 </section>
 
@@ -156,9 +163,11 @@ h3{font:600 1.05rem var(--body);margin:0}
 <section id="form">
   <h2 class="sec">FORMAÇÃO</h2>
   <ul class="xp">
-    <li><span class="when">Graduação</span><div><p class="dim">Análise e Desenvolvimento de Sistemas, Fatec (Faculdade de Tecnologia do Estado de São Paulo).</p></div></li>
-    <li><span class="when">Pós-graduação</span><div><p class="dim">Engenharia de Software.</p></div></li>
-    <li><span class="when">Inglês</span><div><p class="dim">C1, avançado, pelo EF SET. <a href="https://cert.efset.org/WXJnvc" target="_blank" rel="noopener">Ver certificado</a></p></div></li>
+    <li><span class="when">Graduação</span><div><p class="dim">Tecnologia em Análise e Desenvolvimento de Sistemas, Fatec Presidente Prudente, 2018.</p></div></li>
+    <li><span class="when">Pós-graduação</span><div><p class="dim">Engenharia de Software, Unopar, 2023.</p></div></li>
+    <li><span class="when">Cursos</span><div><p class="dim">Java e Spring Boot (AlgaWorks) e Java10x.</p></div></li>
+    <li><span class="when">Em andamento</span><div><p class="dim">Pentest Profissional (Desec Security).</p></div></li>
+    <li><span class="when">Inglês</span><div><p class="dim">Inglês avançado em leitura e escuta (EF SET C1), conversação intermediária. <a href="https://cert.efset.org/WXJnvc" target="_blank" rel="noopener">Ver certificado</a></p></div></li>
   </ul>
 </section>
 
@@ -170,9 +179,10 @@ h3{font:600 1.05rem var(--body);margin:0}
 
 <section id="contato">
   <h2 class="sec">CONTATO</h2>
+  <p><a class="btn" href="/assets/Marco-Favero-CV.pdf" download>Baixar CV (PDF)</a></p>
   <ul class="contact">
     <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/marco-favero/" target="_blank" rel="noopener">linkedin.com/in/marco-favero</a></li>
-    <li><b>E-mail</b><span style="user-select:all">dev.faveromarco@gmail.com</span></li>
+    <li><b>E-mail</b><a href="mailto:dev.faveromarco@gmail.com">dev.faveromarco@gmail.com</a></li>
     <li><b>GitHub</b><a href="https://github.com/marcofavero3" target="_blank" rel="noopener">github.com/marcofavero3</a></li>
   </ul>
 </section>
@@ -182,7 +192,7 @@ h3{font:600 1.05rem var(--body);margin:0}
 (()=>{'use strict';
 const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),W=352,H=312,OX=176,OY=122;
 const img=ctx.createImageData(W,H),buf=new Uint32Array(img.data.buffer);
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,canHover=matchMedia('(hover:hover)').matches;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,canHover=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const BAY=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
 const pk=(r,g,b)=>((255<<24)|(b<<16)|(g<<8)|r)>>>0;
 const P=c=>pk(c[0],c[1],c[2]);
@@ -212,9 +222,9 @@ const B=[
  {id:'auto',sign:'AUTOMAÇÃO',bi:0,bj:1,a:26,b:26,h:38,n:[32,26,40],d:[124,104,134],acc:[196,156,255],win:[6,7,3,4],on:[255,214,130],to:'auto',
   k:'TORRE DE TRANSMISSÃO',t:'AUTOMAÇÃO E IA',x:'Automações em n8n para clientes e modelos de linguagem em sistemas reais. Integrações com Pagar.me, Memed, Mercado Livre e Resend.'},
  {id:'fatec',sign:'FORMAÇÃO',bi:2,bj:0,a:36,b:28,h:26,n:[42,28,26],d:[182,120,96],acc:[130,224,150],win:[7,9,5,5],on:[255,226,160],to:'form',
-  k:'ESCOLA',t:'FORMAÇÃO',x:'Análise e Desenvolvimento de Sistemas pela Fatec, pós-graduação em Engenharia de Software e inglês C1 pelo EF SET.'},
+  k:'ESCOLA',t:'FORMAÇÃO',x:'Análise e Desenvolvimento de Sistemas pela Fatec, pós em Engenharia de Software e inglês avançado em leitura e escuta (EF SET C1), conversação intermediária.'},
  {id:'proj',sign:'PROJETOS',bi:1,bj:1,a:36,b:32,h:30,n:[26,32,36],d:[112,130,132],acc:[255,140,90],win:[8,10,5,5],on:[255,214,130],to:'proj',
-  k:'OFICINA',t:'PROJETOS',x:'Bancada e Closr no ar, FavSys em uso por um cliente, StudyOS em testes e o MatchCV em construção.'},
+  k:'OFICINA',t:'PROJETOS',x:'Margem em testes e Kanban com código aberto, em Java com Spring Boot e Angular. Bancada e FavSys em uso, Closr no ar e StudyOS em testes.'},
  {id:'sobre',sign:'SOBRE',bi:0,bj:2,a:28,b:26,h:20,n:[54,30,14],d:[228,134,58],acc:[255,238,205],win:[9,12,7,8],on:[255,236,190],to:'sobre',
   k:'CASA',t:'SOBRE MIM',x:'Sempre trabalhei com tecnologia: atendimento, suporte, venda de peças e desenvolvimento de software. Sou de Dracena, SP.'},
  {id:'contato',sign:'CONTATO',bi:2,bj:1,a:26,b:24,h:24,n:[30,34,46],d:[152,162,180],acc:[255,116,116],win:[7,9,4,5],on:[255,214,130],to:'contato',
@@ -319,7 +329,7 @@ const pos=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.w
 cv.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;ptr=pos(e);const h=hit(ptr[0],ptr[1]);if(h!==hov){hov=h;show(h?h.id:sel)}cv.style.cursor=h?'pointer':'default';kick()});
 cv.addEventListener('pointerleave',()=>{ptr=null;if(hov){hov=null;show(sel)}});
 cv.addEventListener('click',e=>{const p=pos(e),o=hit(p[0],p[1]);if(o)choose(o.id)});
-document.getElementById('hint').textContent=canHover?'PASSE O MOUSE PELA CIDADE: OS PRÉDIOS ACENDEM. CLIQUE PARA ABRIR.':'TOQUE EM UM PRÉDIO PARA ACENDER E ABRIR.';
+document.getElementById('hint').textContent=canHover?'PASSE O MOUSE PELA CIDADE: OS PRÉDIOS ACENDEM. CLIQUE PARA ABRIR.':'TOQUE NOS PRÉDIOS PARA ACENDER E ABRIR.';
 function size(){const s=innerWidth>1040?2:Math.max(1,Math.min(2,Math.floor((innerWidth-32)/W)));cv.style.width=W*s+'px'}
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(t){e.preventDefault();t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}}));
 addEventListener('resize',size);size();
